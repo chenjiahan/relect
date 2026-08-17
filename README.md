@@ -1,3 +1,5 @@
+
+
 # Relect
 A Tiny React Single Select Component.    
 [Example](http://chenjiahan.github.io/relect/)
@@ -47,7 +49,7 @@ Property|Type|Default|Description
 width|number|240|width of select
 height|number|36|height of select
 options|array|/|options
-chosen|number|/|index of chosen option
+chosen|number or null|/|index of chosen option
 tabIndex|number|-1|tab order
 disabled|bool|false|whether to disable select
 autoBlur|bool|false|auto blur after selection 
